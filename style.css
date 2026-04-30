@@ -1,0 +1,824 @@
+/* =========================
+   RESET & VARIABEL WARNA
+   ========================= */
+
+:root {
+  --bg-main: #ffffff;        /* ruang napas */
+  --bg-accent: #0b0b0b;     /* hitam logo / teknologi */
+  --text-main: #111111;
+  --text-muted: #666666;
+  --accent: #d92c2c;        /* MERAH LOGO */
+  --border: #e5e5e5;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, sans-serif;
+  line-height: 1.7;
+  background: var(--bg-main);
+  color: var(--text-main);
+}
+
+/* =========================
+   HEADER
+   ========================= */
+
+.main-nav {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.site-header {
+  border-bottom: 2px solid var(--accent);
+  padding: 16px 24px;
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.site-logo {
+  display: flex;
+  align-items: center;
+}
+
+.site-logo img {
+  height: 100px;
+  width: auto;
+  max-width: 340px;
+  object-fit: contain;
+  display: block;
+  filter: contrast(1.15);
+  transform: translateX(4px);
+}
+
+.main-nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: var(--text-main);
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.main-nav a:hover {
+  color: var(--accent);
+}
+
+/* =========================
+   MAIN
+   ========================= */
+
+.site-main {
+  padding: 80px 24px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+/* =========================
+   MODE & JUDUL (AKSEN RITMIS)
+   ========================= */
+
+.mode {
+  animation: fadeUp 0.35s ease;
+}
+
+.mode h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  position: relative;
+  padding-left: 16px;
+}
+
+.mode h2::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.3em;
+  width: 6px;
+  height: 70%;
+  background: var(--accent);
+}
+
+.lead {
+  max-width: 600px;
+  margin-bottom: 40px;
+  color: var(--text-muted);
+}
+
+/* =========================
+   HOME
+   ========================= */
+
+.entry-points button {
+  margin-right: 16px;
+  padding: 14px 20px;
+  font-size: 1rem;
+  cursor: pointer;
+  border: 1px solid var(--border);
+  background: transparent;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.entry-points button:hover {
+  background: var(--bg-accent);
+  color: #ffffff;
+}
+
+/* =========================
+   VST
+   ========================= */
+
+.vst-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 24px;
+}
+
+.vst-card {
+  padding: 40px;
+  border: 1px solid var(--border);
+  text-align: center;
+  font-weight: 600;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.vst-card:hover {
+  background: var(--bg-accent);
+  color: #ffffff;
+  transform: translateY(-6px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+}
+
+/* VST FEATURED (PRODUK UTAMA) */
+.vst-featured {
+  grid-column: span 2;
+  text-align: left;
+}
+
+.vst-type {
+  font-size: 0.85rem;
+  color: var(--accent);
+  margin-bottom: 10px;
+}
+
+.vst-desc {
+  font-size: 0.95rem;
+  font-weight: normal;
+  margin-bottom: 10px;
+}
+
+.vst-meta {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin: 12px 0;
+}
+
+.vst-actions {
+  margin-top: 20px;
+  display: flex;
+  gap: 12px;
+}
+
+/* BUTTONS */
+.btn-primary {
+  padding: 10px 18px;
+  background: var(--accent);
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 0.85rem;
+}
+
+.btn-secondary {
+  padding: 10px 18px;
+  border: 1px solid var(--border);
+  color: var(--text-main);
+  text-decoration: none;
+  font-size: 0.85rem;
+}
+
+.btn-primary.disabled {
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+/* =========================
+   TULISAN
+   ========================= */
+
+.post-preview {
+  margin-bottom: 40px;
+}
+
+.post-preview p {
+  max-width: 600px;
+}
+
+.meta {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+/* =========================
+   FOOTER
+   ========================= */
+
+.site-footer {
+  border-top: 1px solid var(--border);
+  padding: 20px;
+  font-size: 0.85rem;
+}
+
+/* =========================
+   UTIL
+   ========================= */
+
+.hidden {
+  display: none;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0,0,0,0);
+}
+
+/* =========================
+   ANIMASI MODE
+   ========================= */
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =========================
+   RESPONSIVE (TABLET & HP)
+   ========================= */
+
+@media (max-width: 768px) {
+
+  /* HEADER */
+  .header-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .site-logo img {
+    height: 120px;
+    width: auto;
+  }
+
+  .main-nav {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+
+  .main-nav a {
+    margin: 0;
+  }
+
+  /* MAIN */
+  .site-main {
+    padding: 60px 16px;
+  }
+
+  /* HERO */
+  .mode h2 {
+    font-size: 1.6rem;
+  }
+
+  .lead {
+    font-size: 0.95rem;
+  }
+
+  /* ENTRY POINTS */
+  .entry-points {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .entry-points button {
+    width: 100%;
+  }
+
+  /* VST */
+  .vst-card {
+    padding: 28px;
+  }
+
+  .vst-featured {
+    grid-column: span 1;
+  }
+}
+
+/* =========================
+   DOKUMENTASI PAGE
+   ========================= */
+
+.mode-doc {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.doc-subtitle {
+  color: var(--text-muted);
+  margin-top: 8px;
+}
+
+.doc-image img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.doc-content h3 {
+  margin-top: 40px;
+  margin-bottom: 12px;
+}
+
+.doc-content ul {
+  padding-left: 20px;
+  margin-bottom: 24px;
+}
+
+.doc-download {
+  margin-top: 80px;
+  text-align: center;
+}
+
+/* =========================
+   HEADER — CENTER OPTIK (FINAL FIX)
+   ========================= */
+
+body.doc-active .site-header {
+  padding: 24px 0;
+}
+
+body.doc-active .header-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+body.doc-active .site-logo {
+  margin-bottom: 12px;
+}
+
+body.doc-active .site-logo img {
+  display: block;
+  margin: 0 auto;          /* ⬅️ TRUE CENTER */
+  max-width: 900px;
+  width: 70%;
+  height: auto;
+}
+
+/* NAV DI BAWAH LOGO */
+body.doc-active .main-nav {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+}
+
+body.doc-active .main-nav a {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+body.doc-active .main-nav a:hover {
+  color: var(--accent);
+}
+
+/* =========================
+   DOKUMENTASI (REVISI)
+   ========================= */
+
+.doc-image {
+  max-width: 720px;   /* JANGAN full */
+  margin: 32px 0 48px;
+}
+
+.doc-image img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* =========================
+   DOKUMENTASI PAGE (FINAL)
+   ========================= */
+
+.mode-doc {
+  max-width: 1100px;
+  margin: auto;
+}
+
+/* Judul & subtitle */
+.doc-header {
+  max-width: 760px;
+  margin: 0 0 24px;
+  text-align: left;
+}
+
+.doc-subtitle {
+  color: var(--text-muted);
+  margin-top: 6px;
+}
+
+/* Gambar VST — SEJAJAR KIRI */
+.doc-image {
+  max-width: 760px;
+  margin: 24px 0 32px; /* ⬅️ PENTING: TANPA auto */
+}
+
+.doc-image img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Konten teks */
+.doc-content {
+  max-width: 760px;
+  margin: 0; /* ⬅️ PAKSA KIRI */
+}
+
+.doc-content h3 {
+  margin-top: 40px;
+  margin-bottom: 12px;
+}
+
+.doc-content ul {
+  padding-left: 20px;
+  margin-bottom: 24px;
+}
+
+/* Tombol download */
+.doc-download {
+  margin-top: 64px;
+  text-align: left;
+}
+
+.work-audio {
+  margin-top: 20px;
+}
+
+.work-audio audio {
+  width: 100%;
+  max-width: 520px;
+}
+
+.work-note {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-top: 16px;
+}
+
+/* =========================
+   ABOUT – JUSTIFY TEXT
+   ========================= */
+
+#mode-about p {
+  text-align: justify;
+  text-justify: inter-word;
+  max-width: 100%;
+}
+
+/* =========================
+   WRITING – JUSTIFY TEXT
+   ========================= */
+
+#mode-tulisan p {
+  text-align: justify;
+  text-justify: inter-word;
+  max-width: 100%;
+}
+
+/* =========================
+   DEMO VIDEO
+   ========================= */
+
+.demo-video {
+  margin-top: 24px;
+}
+
+.demo-video video {
+  width: 100%;
+  max-width: 720px;
+  display: block;
+}
+
+/* =========================
+   VST LAYOUT FINAL (FIX)
+   ========================= */
+
+.vst-layout {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* GAMBAR */
+.vst-image {
+  flex: 1;
+}
+
+.vst-image img {
+  width: 100%;
+  max-width: 420px;
+  height: auto;
+  display: block;
+  border-radius: 10px;
+}
+
+/* TEKS */
+.vst-info {
+  flex: 1;
+  max-width: 520px;
+}
+
+/* CARD BIAR NAFAS */
+.vst-card {
+  padding: 40px;
+  border: 1px solid var(--border);
+  transition: all 0.25s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+/* =========================
+   RESPONSIVE
+   ========================= */
+
+@media (max-width: 768px) {
+  .vst-layout {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .vst-image img {
+    max-width: 100%;
+  }
+
+  .vst-info {
+    max-width: 100%;
+  }
+}
+
+/* =========================
+   VST PAGE (BALANCED SIZE)
+   ========================= */
+
+#mode-vst .vst-grid {
+  display: flex;
+  justify-content: left;
+}
+
+/* CARD */
+#mode-vst .vst-card {
+  max-width: 500px; /* dari 720 → lebih compact */
+  width: 100%;
+  padding: 32px;
+  text-align: left;
+}
+
+/* GAMBAR */
+.vst-image-top img {
+  width: 100%;
+  max-width: 380px; /* dari 520 → lebih kecil */
+  height: auto;
+  margin: 0 auto 20px;
+  display: block;
+  border-radius: 7px;
+}
+
+/* TEKS */
+#mode-vst .vst-info {
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+/* BUTTON */
+#mode-vst .vst-actions {
+  justify-content: center;
+  margin-top: 16px;
+}
+
+.home-vst {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+#mode-vst .vst-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 32px;
+}
+
+@media (max-width: 768px) {
+  #mode-vst .vst-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* =========================
+   HOME VST (SIDE LAYOUT)
+   ========================= */
+
+#mode-home .vst-card {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+  text-align: left;
+}
+
+/* GAMBAR */
+#mode-home .vst-image {
+  flex-shrink: 0;
+}
+
+#mode-home .vst-image img {
+  width: 400px;
+  height: auto;
+  display: block;
+  border-radius: 8px;
+}
+
+/* TEKS */
+#mode-home .vst-info {
+  flex: 1;
+}
+
+@media (max-width: 768px) {
+  #mode-home .vst-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  #mode-home .vst-image img {
+    width: 100%;
+  }
+}
+
+/* FRAME GAMBAR BERSAMA */
+.vst-image-top {
+  width: 100%;
+  height: 220px; /* tinggi sama semua */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+/* GAMBAR DI DALAM FRAME */
+.vst-image-top img {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+/* GRID BIAR SEMUA CARD SAMA TINGGI */
+#mode-vst .vst-grid {
+  align-items: stretch;
+}
+
+/* CARD JADI FLEX COLUMN */
+#mode-vst .vst-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+/* ISI TEKS */
+#mode-vst .vst-info {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+/* META DIDORONG KE BAWAH */
+#mode-vst .vst-meta {
+  margin-top: auto;
+}
+
+/* BUTTON DI BAWAH */
+#mode-vst .vst-actions {
+  margin-top: 12px;
+}
+
+/* =========================
+   AUTH (LOGIN)
+   ========================= */
+
+.auth-container {
+  display: flex;
+  gap: 40px;
+  margin-top: 40px;
+  flex-wrap: wrap;
+}
+
+.auth-box {
+  flex: 1;
+  min-width: 280px;
+  border: 1px solid var(--border);
+  padding: 24px;
+}
+
+.auth-box h3 {
+  margin-bottom: 16px;
+}
+
+.auth-box input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border: 1px solid var(--border);
+}
+
+.auth-box button {
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+.auth-divider {
+  text-align: center;
+  margin: 10px 0;
+  color: var(--text-muted);
+}
+
+.profile-box {
+  max-width: 400px;
+  border: 1px solid var(--border);
+  padding: 20px;
+  margin-top: 20px;
+}
+
+.btn-primary:hover {
+  background: #b81f1f;
+}
+
+.btn-secondary:hover {
+  background: var(--bg-accent);
+  color: #fff;
+}
+
+/* =========================
+   UNLOCK PAGE
+   ========================= */
+
+#mode-unlock {
+  max-width: 700px;
+  margin: auto;
+}
+
+#mode-unlock iframe {
+  border-radius: 8px;
+}
+
+#mode-unlock .btn-primary {
+  width: 100%;
+}
+
+#mode-unlock .btn-secondary {
+  font-size: 0.85rem;
+}
+
+.site-logo {
+  flex: 1;
+}
+
+.btn-support {
+  margin-left: 15px;
+  padding: 6px 14px;
+  background: #c62828;
+  color: #fff;
+  border-radius: 20px;
+  text-decoration: none;
+  font-size: 0.85rem;
+  transition: all 0.2s ease;
+}
+
+.btn-support:hover {
+  background: #a61c1c;
+}

@@ -1,0 +1,930 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RITMANUSA</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER (GLOBAL) -->
+  <header class="site-header">
+    <div class="header-inner">
+
+      <h1 class="site-logo">
+        <a href="#" id="nav-home">
+          <img src="assets/img/Ritmanusa-logo.png" alt="RITMANUSA Logo">
+          <span class="sr-only">RITMANUSA</span>
+        </a>
+      </h1>
+
+      <nav class="main-nav">
+        <a href="#" id="btn-home">Home</a>
+        <a href="#" id="btn-vst">VST</a>
+        <a href="#" id="btn-tulisan">Writing</a>
+        <a href="#" id="btn-about">About</a>
+        <a href="https://saweria.co/ritmanusa" target="_blank" class="btn-support">
+          Support
+        </a>
+        <a href="#" id="btn-login">Login</a>
+        <span id="user-info" style="margin-left: 20px;"></span>
+      </nav>
+
+    </div>
+  </header>
+
+  <!-- MAIN -->
+  <main class="site-main">
+
+    <!-- HOME -->
+<!-- HOME -->
+<section id="mode-home" class="mode">
+
+  <div class="home-intro">
+    <h2>Welcome to RITMANUSA</h2>
+
+    <p class="lead">
+      Explore a diverse collection of software available for Windows, macOS, and Linux.
+    </p>
+
+    <p>
+      Discover a variety of tools ranging from productivity applications,
+      multimedia editing, graphic design, development, to everyday computing needs.
+    </p>
+
+    <p>
+      Each listing includes essential information such as key features,
+      supported platforms, and basic system requirements to help you choose
+      the most suitable software.
+    </p>
+
+    <p>
+      All content is organized in a clean and structured layout,
+      making it easy to browse and explore.
+    </p>
+  </div>
+
+  <!-- VST DI HOME -->
+  <div class="home-vst">
+
+    <!-- KENDANG -->
+    <div class="vst-card">
+      <div class="vst-image">
+        <img src="assets/img/vst-kendang.png">
+      </div>
+
+      <div class="vst-info">
+        <h3>Kendang Sunda – Sada Nusantara</h3>
+        <p class="vst-type">VSTi · Traditional Sundanese Instrument</p>
+
+        <p class="vst-desc">
+          A sampling-based virtual instrument that captures the expressive
+          character of Sundanese kendang for digital music production.
+        </p>
+
+        <div class="vst-actions">
+          <a href="#" class="btn-primary" onclick="showMode('dokumentasi')">
+            View Details
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ANGKLUNG -->
+    <div class="vst-card">
+      <div class="vst-image">
+        <img src="assets/img/angklung.png">
+      </div>
+
+      <div class="vst-info">
+        <h3>Angklung Ragam Laras</h3>
+        <p class="vst-type">VSTi · Traditional Bamboo Instrument</p>
+
+        <p class="vst-desc">
+          A virtual angklung instrument based on sampling, featuring rich microtonal characteristics.
+        </p>
+
+        <div class="vst-actions">
+          <a href="#" class="btn-primary" onclick="showMode('angklung')">
+          View Details
+          </a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
+    <!-- VST -->
+<section id="mode-vst" class="mode hidden">
+  <h2>VST</h2>
+
+  <div class="vst-grid">
+
+    <!-- KENDANG -->
+    <div class="vst-card">
+      <div class="vst-image-top">
+        <img src="assets/img/vst-kendang.png">
+      </div>
+
+      <div class="vst-info">
+        <h3>Kendang Sunda – Sada Nusantara</h3>
+        <p class="vst-type">VSTi · Traditional Sundanese Instrument</p>
+
+        <p class="vst-desc">
+          A sampling-based virtual instrument that captures the expressive
+          character of Sundanese kendang for digital music production.
+        </p>
+
+        <p class="vst-meta">
+          Status: Prototype<br>
+          Version: 1.1<br>
+          Platform: Windows, macOS
+        </p>
+
+        <div class="vst-actions">
+          <a href="#" class="btn-primary" onclick="showMode('dokumentasi')">
+            View Details
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ANGKLUNG -->
+    <div class="vst-card">
+      <div class="vst-image-top">
+        <img src="assets/img/angklung.png">
+      </div>
+
+      <div class="vst-info">
+        <h3>Angklung Ragam Laras</h3>
+        <p class="vst-type">VSTi · Traditional Bamboo Instrument</p>
+
+        <p class="vst-desc">
+          A sampling-based virtual angklung instrument featuring microtonal sound.
+        </p>
+
+        <p class="vst-meta">
+          Status: Prototype<br>
+          Version: 1.0<br>
+          Platform: Windows, macOS
+        </p>
+
+        <div class="vst-actions">
+          <a href="#" class="btn-primary" onclick="showMode('angklung')">
+            View Details
+          </a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+    <!-- DOKUMENTASI -->
+<section id="mode-dokumentasi" class="mode mode-doc hidden">
+
+  <!-- HEADER DOKUMENTASI -->
+  <div class="doc-header">
+    <h2>Kendang Sunda – Sada Nusantara</h2>
+    <p class="doc-subtitle">
+      Virtual Instrument · VSTi · Sampling-Based
+    </p>
+  </div>
+
+  <!-- GAMBAR UI -->
+  <div class="doc-image">
+    <img
+      src="assets/img/vst-kendang.png"
+      alt="Kendang Sunda – Ragam Laras"
+    />
+  </div>
+
+  <!-- DESKRIPSI & INFORMASI -->
+<div class="doc-content">
+
+  <p>
+    Kendang Sunda – Sada Nusantara merupakan instrumen virtual (VSTi) berbasis sampling yang dikembangkan sebagai bagian dari penelitian mengenai integrasi instrumen tradisional Sunda ke dalam ekosistem produksi musik digital.
+    Instrumen ini dirancang untuk menghadirkan karakter ritmis kendang Sunda secara fleksibel, ekspresif, dan dapat diakses melalui Digital Audio Workstation (DAW).
+  </p>
+
+  <p>
+    Seluruh material bunyi direkam langsung dari instrumen kendang asli, kemudian dipetakan ke dalam sistem MIDI. Pendekatan ini memungkinkan pengguna untuk mengontrol dinamika, aksen, dan artikulasi permainan secara detail tanpa bergantung pada pola atau groove otomatis.
+  </p>
+
+  <h3>Bunyi Utama</h3>
+  <ul>
+    <li>Gedug</li>
+    <li>Kemprang</li>
+    <li>Kentrung</li>
+    <li>Keplak</li>
+  </ul>
+
+  <h3>Penggunaan</h3>
+  <ul>
+    <li>Produksi musik digital berbasis DAW (FL Studio, Ableton, Cubase, dll.)</li>
+    <li>Performa real-time menggunakan MIDI controller</li>
+    <li>Eksplorasi sound design berbasis instrumen tradisional</li>
+    <li>Media pembelajaran dalam konteks teknologi musik dan etnomusikologi</li>
+  </ul>
+
+  <h3>Keunggulan</h3>
+  <ul>
+    <li>Berbasis instrumen asli (sampling real kendang Sunda)</li>
+    <li>Kontrol parameter permainan melalui MIDI (velocity, timing, artikulasi)</li>
+    <li>Instrumen Virtual (VSTi) mandiri sehingga tidak menghabiskan penyimpanan dan ringan</li>
+  </ul>
+
+  <h3>Pengembangan</h3>
+  <p>
+    Kendang Sunda – Sada Nusantara saat ini masih berada pada tahap prototipe dan akan terus dikembangkan secara berkelanjutan (on going).
+    Pengembangan ke depan meliputi penambahan variasi artikulasi, peningkatan kualitas sampling, pengembangan antarmuka (UI), MIDI Pack, penambahan Grove, serta integrasi fitur-fitur kontrol yang lebih kompleks untuk mendukung kebutuhan komposer dan produser musik.
+  </p>
+
+</div>
+
+  <!-- =========================
+       KARYA
+       ========================= -->
+
+  <article class="doc-content">
+    <h3>Karya</h3>
+    <article class="doc-work">
+      <h4>Epilogue of the Eastern Sky</h4>
+      <p class="meta">2026 · Komposisi Digital</p>
+
+      <p>
+        <strong>Epilogue of the Eastern Sky</strong> merupakan karya komposisi
+        digital yang mengeksplorasi penggunaan
+        <em>Kendang Sunda – Sada Nusantara</em> sebagai elemen ritmis utama
+        dalam konteks produksi musik modern.
+        Seluruh bagian kendang diprogram secara manual melalui MIDI,
+        tanpa pola otomatis, untuk mempertahankan kontrol penuh terhadap
+        dinamika, aksen, dan artikulasi permainan.
+      </p>
+
+      <p>
+        Dalam karya ini, kendang Sunda tidak diposisikan sebagai ornamen
+        tradisional semata, melainkan sebagai fondasi ritmis yang berdialog
+        dengan lapisan musikal lain di dalam DAW.
+        Pendekatan ini menunjukkan bagaimana instrumen tradisi dapat
+        diintegrasikan secara fungsional ke dalam workflow komposisi digital.
+      </p>
+
+      <p class="work-note">
+        Karya ini dapat diputar penuh sebagai referensi penggunaan
+        Kendang Sunda – Sada Nusantara dalam konteks komposisi digital.
+      </p>
+
+      <!-- FULL SONG PLAYER -->
+  <div class="work-audio">
+    <audio controls controlsList="nodownload noplaybackrate" preload="metadata">
+      <source
+        src="assets/audio/epilogue-of-the-eastern-sky/Epilogue.mp3"
+        type="audio/mpeg"
+        >
+        Browser kamu tidak mendukung audio player
+    </audio>
+  </div>
+    </article>
+
+  <!-- =========================
+       DEMO
+       ========================= -->
+<div class="doc-content">
+
+    <h3>Demo</h3>
+
+<div class="demo-video">
+  <video controls playsinline preload="metadata">
+  <source src="assets/video/demo-kendang.mp4"
+    type="video/mp4"
+    >
+    Browser kamu tidak mendukung video.
+  </video>
+</div>
+
+    <p>
+      Bagian demo menampilkan proses penggunaan
+      <em>Kendang Sunda – Sada Nusantara</em> di dalam lingkungan
+      Digital Audio Workstation (DAW).
+    </p>
+
+    <p>
+     Demo ini menampilkan hasil penggunaan Kendang Sunda – Sada Nusantara
+     dalam konteks komposisi digital. Fokus utama berada pada bagaimana
+     instrumen ini berfungsi sebagai elemen ritmis dalam membangun
+     struktur dan dinamika musik secara keseluruhan.
+    </p>
+
+    <p>
+     Seluruh bagian kendang diprogram secara manual melalui MIDI,
+     tanpa menggunakan groove bawaan, sehingga setiap pola ritmis
+     sepenuhnya dikendalikan oleh pengguna. Hal ini memungkinkan
+     terciptanya ekspresi musikal yang lebih fleksibel dan kontekstual
+     sesuai kebutuhan komposisi.
+    </p>
+
+  <!-- DOWNLOAD -->
+<div class="doc-download">
+  <a href="#" class="btn-primary" onclick="openUnlock('https://tpi.li/KendangSunda');return false;">
+    Download
+  </a>
+
+  <a href="https://saweria.co/ritmanusa" target="_blank" class="btn-secondary" style="margin-left:10px;">
+    Support Creator
+  </a>
+</div>
+
+</section>
+
+<!-- DOKUMENTASI ANGKLUNG -->
+<section id="mode-angklung" class="mode mode-doc hidden">
+
+  <div class="doc-header">
+    <h2>Angklung Ragam Laras</h2>
+    <p class="doc-subtitle">
+     · Library Kontakt · Virtual Instrumen
+    </p>
+  </div>
+
+  <div class="doc-image">
+    <img src="assets/img/angklung.png" alt="Angklung VST">
+  </div>
+
+  <div class="doc-content">
+
+    <p>
+      Instrumen ini adalah angklung tradisional sunda yang
+      mengangkat konsep microtonal rakitan 15 nada dari
+      karawitan sunda yang diciptakan oleh R.M.A. Kusumadinata dan memungkinkan eksplorasi
+      laras dan warna bunyi yang lebih luas dibandingkan sistem nada
+      diatonis konvensional.
+    </p>
+
+    <h3>Karakter</h3>
+    <ul>
+      <li>Berbasis sampling angklung asli</li>
+      <li>Microtonal tuning Sundanese</li>
+    </ul>
+
+    <h3>Penggunaan</h3>
+    <ul>
+      <li>Produksi musik digital</li>
+      <li>Eksperimen sound design</li>
+      <li>Eksplorasi laras non-diatonis</li>
+    </ul>
+
+  </div>
+
+  <!-- DEMO (optional nanti bisa ditambah video) -->
+
+  <!-- DOWNLOAD -->
+<div class="doc-download">
+  <a href="#" class="btn-primary" onclick="openUnlock('https://tpi.li/AngklungRagamLaras');return false;">
+    Download
+  </a>
+
+  <a href="https://saweria.co/ritmanusa" target="_blank" class="btn-secondary" style="margin-left:10px;">
+    Support Creator
+  </a>
+</div>
+
+</section>
+
+    <!-- TULISAN -->
+    <section id="mode-tulisan" class="mode hidden">
+      <h2>Writing</h2>
+
+<article class="post-preview">
+  <h3>Mengenal Kendang Sunda: Fungsi dan Karakter Permainannya</h3>
+  <p class="meta">26 Februari 2026</p>
+
+  <p>
+    Kendang Sunda merupakan salah satu instrumen ritmis utama dalam
+    karawitan Sunda yang berperan sebagai pengatur tempo, dinamika,
+    dan struktur musikal. Dalam berbagai sajian seperti jaipongan, degung, kiliningan, dan kesenian lainnya,
+    serta kendang tidak hanya mengiringi, tetapi juga memimpin jalannya sebuah sajian.
+  </p>
+
+  <p>
+    Permainan kendang Sunda memiliki kekhasan pada variasi pukulan
+    dan pola ritmis yang dihasilkan dari beberapa bagian bunyi,
+    seperti gedug, kemprang, kentrung, dan keplak.
+    Setiap bunyi memiliki fungsi tersendiri dalam membentuk aksen
+    dan karakter irama, sehingga permainan kendang sangat bergantung
+    pada rasa, pengalaman, dan interaksi dengan pemain lain.
+  </p>
+
+  <p>
+    Melalui pemahaman terhadap fungsi dan karakter permainan kendang Sunda,
+    kita dapat melihat bahwa instrumen ini bukan sekadar alat ritmis,
+    tetapi juga elemen penting dalam membangun ekspresi dan identitas
+    musikal dalam tradisi Sunda.
+  </p>
+</article>
+
+     <article class="post-preview">
+        <h3>Kenapa Instrumen Virtual Bisa Terasa “Hidup”</h3>
+         <p class="meta">20 Februari 2026</p>
+         <p>
+          Instrumen virtual tidak hanya ditentukan oleh kualitas sampel suara,
+          tetapi oleh bagaimana instrumen tersebut merespons permainan pengguna.
+          Respons dinamika, detail transien, serta kontrol MIDI menjadi faktor utama
+         dalam membentuk pengalaman bermain yang terasa ekspresif.
+       </p>
+        <p>
+         Artikel ini mengulas hubungan antara desain instrumen digital,
+         kontrol performatif, dan persepsi pendengaran dalam menciptakan
+        instrumen virtual yang tidak sekadar terdengar, tetapi terasa hidup.
+       </p>
+     </article>
+
+        <article class="post-preview">
+  <h3>Angklung Ragam Laras</h3>
+  <p class="meta">1 Maret 2026</p>
+
+  <p>
+    Angklung Ragam Laras merupakan instrumen tradisional sunda yang diciptakan oleh Endah Irawan seorang dosen ISBI Bandung.
+    Konsep dasar yang digunakan mengacu pada sistem microtonal, khususnya gagasan
+    laras hasil pemikiran R.M.A. Kusumadinata yang mengembangkan sistem 15 nada.
+    Pendekatan ini membuka ruang bagi warna bunyi yang lebih kaya, serta kemungkinan ekspresi musikal yang
+    tidak terbatas pada interval-interval yang baku.
+  </p>
+
+  <p>
+    Dalam pengembangannya ke ranah digital, konsep tersebut kemudian diterapkan
+    dalam bentuk library berbasis sampler <em>Kontakt</em>. Setiap bunyi angklung
+    direkam dari instrumen asli, lalu dipetakan ke dalam sistem MIDI sehingga
+    dapat dimainkan secara fleksibel melalui Digital Audio Workstation (DAW).
+  </p>
+
+  <p>
+    Berbeda dengan instrumen virtual mandiri (VSTi), Angklung Ragam Laras
+    memerlukan <em>Kontakt</em> sebagai media utama untuk menjalankan library ini.
+  </p>
+
+  <p>
+    Melalui pendekatan ini, angklung tidak hanya hadir sebagai instrumen tradisi,
+    tetapi sebagai medium eksplorasi bunyi yang terus berkembang dalam ekosistem
+    musik digital modern khususnya angklung sunda.
+  </p>
+</article>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="mode-about" class="mode hidden">
+      <h2>About RITMANUSA</h2>
+
+        <p>
+          RITMANUSA adalah ruang eksplorasi bunyi dan pengembangan instrumen digital.
+        </p>
+
+        <p>
+          Platform ini berfokus pada penciptaan dan pengembangan Virtual Instrument (VST)
+          yang dirancang untuk kebutuhan produksi musik modern, sound design, dan eksperimen audio.
+          Setiap instrumen dikembangkan dari praktik langsung, dengan pendekatan yang mengutamakan
+          karakter suara, respons permainan, dan fleksibilitas penggunaan.
+        </p>
+
+        <p>
+          Selain mengembangkan instrumen sendiri, RITMANUSA juga menyediakan berbagai VST lainnya
+          yang telah banyak digunakan dalam produksi musik digital. Hal ini bertujuan untuk
+          menghadirkan pilihan instrumen yang lebih luas serta mendukung kebutuhan musisi,
+          komposer, dan produser dalam satu ruang yang terkurasi.
+        </p>
+
+        <p>
+          Setiap instrumen dirancang atau dipilih dengan mempertimbangkan aspek musikalitas,
+          kemudahan penggunaan, dan potensi eksplorasi suara, sehingga dapat digunakan
+          dalam berbagai konteks produksi musik.
+        </p>
+
+        <p>
+          RITMANUSA merupakan proyek yang terus berkembang (on going),
+          sebagai ruang untuk membangun, bereksperimen, dan merilis instrumen digital
+          yang relevan bagi musisi masa kini.
+        </p>
+        <div style="margin-top:30px; text-align:left;">
+          <h3>Dukung RITMANUSA</h3>
+        
+          <p style="max-width:auto; margin:15px 0; line-height:1.7; text-align:justify; color: #444;">
+            Jika kamu merasa instrumen ini bermanfaat, kamu bisa mendukung
+            pengembangan RITMANUSA agar terus berkembang dan menghadirkan
+            karya-karya baru di masa depan.
+          </p>
+        
+          <a href="https://saweria.co/ritmanusa" target="_blank" class="btn-primary"
+            style="margin-top:15px; display:inline-block;">
+            Support via Saweria
+          </a>
+        </div>
+    </section>
+
+    <section id="mode-profile" class="mode hidden">
+    
+      <h2>User Profile</h2>
+    
+      <div class="profile-box">
+        <p><strong>Username:</strong> <span id="profile-name"></span></p>
+        <p><strong>Email:</strong> <span id="profile-email"></span></p>
+    
+        <button class="btn-primary" onclick="logout()">Logout</button>
+      </div>
+    
+    </section>
+
+<section id="mode-unlock" class="mode hidden">
+
+  <h2>Unlock Free Download</h2>
+
+  <p>
+    Untuk membuka akses download gratis, silakan dukung RITMANUSA:
+  </p>
+
+  <!-- VIDEO -->
+  <div style="max-width:600px;">
+<iframe 
+width="100%" 
+height="315" 
+src="https://www.youtube-nocookie.com/embed/_IkPHYQLprA?rel=0"
+allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+referrerpolicy="strict-origin-when-cross-origin"
+allowfullscreen>
+</iframe>
+  </div>
+
+<!-- 🔥 FALLBACK -->
+<p style="margin-top:10px; font-size:0.9rem;">
+  Jika video tidak muncul,
+  <a href="https://youtu.be/_IkPHYQLprA" target="_blank">
+    klik di sini untuk menonton
+  </a>
+</p>
+
+  <p style="margin-top:10px;">
+    🎧 Tonton video sekitar ±1 menit untuk membuka akses download
+  </p>
+
+  <!-- ACTION BUTTONS -->
+  <div style="margin-top:15px; display:flex; gap:10px; flex-wrap:wrap;">
+
+    <a href="https://www.youtube.com/@bud1505" target="_blank" class="btn-secondary">
+      Subscribe YouTube ▶
+    </a>
+
+    <a href="https://instagram.com/ehh_budii" target="_blank" class="btn-secondary">
+      Follow Instagram
+    </a>
+
+    <a href="https://tiktok.com/@abudd75" target="_blank" class="btn-secondary">
+      Follow TikTok
+    </a>
+
+  </div>
+
+  <!-- UPLOAD BUKTI -->
+  <div style="margin-top:15px;">
+    <p>Upload bukti dukungan</p>
+  
+    <input type="file" id="proof-upload" accept="image/*">
+  
+    <p id="upload-status" style="font-size:0.9rem; color:green; display:none;">
+      Bukti berhasil diupload ✔
+    </p>
+  </div>
+
+  <!-- CHECKBOX -->
+  <div style="margin-top:15px;">
+    <input type="checkbox" id="confirm-support">
+    <label for="confirm-support">
+      Saya sudah menonton dan mendukung 🙌
+    </label>
+  </div>
+
+  <!-- TIMER -->
+<div style="margin-top:15px;">
+  <div style="width:100%; height:10px; background:#ddd; border-radius:5px; overflow:hidden;">
+    <div id="progress-bar" style="height:100%; width:0%; background:#c62828; transition:width 1s;"></div>
+  </div>
+
+  <p id="unlock-timer" style="margin-top:8px; font-size:0.9rem;">
+    Mengaktifkan akses...
+  </p>
+</div>
+
+  <!-- BUTTON -->
+  <button id="unlock-btn" class="btn-primary" style="margin-top:15px; display:none;">
+    Continue Download
+  </button>
+
+</section>
+
+    <section id="mode-login" class="mode hidden">
+    
+      <h2>Login</h2>
+    
+      <div class="auth-container">
+    
+        <!-- LOGIN FORM -->
+        <div class="auth-box">
+          <h3>Sign In</h3>
+    
+          <input type="email" id="login-email" placeholder="Email">
+          <input type="password" id="login-password" placeholder="Password">
+    
+          <button class="btn-primary" onclick="login()">Login</button>
+    
+          <p class="auth-divider">or</p>
+    
+          <button class="btn-secondary" onclick="loginWithGoogle()">Login with Google</button>
+        </div>
+    
+        <!-- REGISTER -->
+        <div class="auth-box">
+          <h3>Create Account</h3>
+      
+          <input type="text" id="register-username" placeholder="Username">
+          <input type="email" id="register-email" placeholder="Email">
+          <input type="password" id="register-password" placeholder="Password">
+    
+          <button class="btn-primary" onclick="register()">Register</button>
+        </div>
+    
+      </div>
+    
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <p>© 2026 RITMANUSA</p>
+  </footer>
+
+  <!-- JS MODE SWITCH -->
+  <!-- FIREBASE (WAJIB DI ATAS SEMUA SCRIPT) -->
+  <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-auth.js"></script>
+
+  <script>
+      const firebaseConfig = {
+          apiKey: "AIzaSyDmSzGBBqukqgfk9ZOZOJBbJ6nzqWNw9PM",
+          authDomain: "ritmanusa.firebaseapp.com",
+          projectId: "ritmanusa",
+          storageBucket: "ritmanusa.firebasestorage.app",
+          messagingSenderId: "57244647450",
+          appId: "1:57244647450:web:63178e439c0ad4455051a3",
+          measurementId: "G-W8L7RCQ3FF"
+        };
+
+        const app = firebase.initializeApp(firebaseConfig);
+        const auth = firebase.auth();
+  </script>
+
+<script>
+  const modes = {
+    home: document.getElementById('mode-home'),
+    vst: document.getElementById('mode-vst'),
+    dokumentasi: document.getElementById('mode-dokumentasi'),
+    angklung: document.getElementById('mode-angklung'), // ⬅️ TAMBAH INI
+    tulisan: document.getElementById('mode-tulisan'),
+    about: document.getElementById('mode-about'),
+    profile: document.getElementById('mode-profile'),
+    login: document.getElementById('mode-login'), //
+    unlock: document.getElementById('mode-unlock') // ⬅️ TAMBAH INI
+  };
+
+  function showMode(name) {
+    Object.values(modes).forEach(m => m.classList.add('hidden'));
+    modes[name].classList.remove('hidden');
+
+    document.body.classList.toggle(
+      'doc-active',
+      name === 'dokumentasi' || name === 'angklung'
+    );
+  }
+
+  // NAVIGATION
+  document.getElementById('btn-home').onclick = e => {
+    e.preventDefault(); showMode('home');
+  };
+  document.getElementById('btn-vst').onclick = e => {
+    e.preventDefault(); showMode('vst');
+  };
+  document.getElementById('btn-tulisan').onclick = e => {
+    e.preventDefault(); showMode('tulisan');
+  };
+  document.getElementById('btn-about').onclick = e => {
+    e.preventDefault(); showMode('about');
+  };
+  document.getElementById('nav-home').onclick = e => {
+    e.preventDefault(); showMode('home');
+  };
+  document.getElementById('btn-login').onclick = e => {
+    e.preventDefault(); showMode('login');
+  };
+
+  // LOGIN
+  function login() {
+    const email = document.getElementById("login-email").value;
+    const password = document.getElementById("login-password").value;
+
+    auth.signInWithEmailAndPassword(email, password)
+      .then(() => {
+        alert("Login berhasil 🔥");
+        showMode('home');
+      })
+      .catch(error => {
+        alert(error.message);
+      });
+  }
+
+  // REGISTER
+  function register() {
+    const username = document.getElementById("register-username").value;
+    const email = document.getElementById("register-email").value;
+    const password = document.getElementById("register-password").value;
+
+    auth.createUserWithEmailAndPassword(email, password)
+      .then(userCredential => {
+        return userCredential.user.updateProfile({
+          displayName: username
+        });
+      })
+      .then(() => {
+        return auth.currentUser.reload();
+      })
+      .then(() => {
+        alert("Akun berhasil dibuat 🚀");
+      })
+      .catch(error => {
+        alert(error.message);
+      });
+  }
+
+  // GOOGLE LOGIN
+  function loginWithGoogle() {
+    const provider = new firebase.auth.GoogleAuthProvider();
+
+    auth.signInWithPopup(provider)
+      .then(result => {
+        const user = result.user;
+
+        alert("Login Google berhasil 🔥");
+
+        // langsung isi profile (biar gak delay)
+        document.getElementById("profile-name").textContent =
+          user.displayName || "-";
+
+        document.getElementById("profile-email").textContent =
+          user.email;
+
+        showMode('home');
+      })
+      .catch(error => {
+        console.error(error);
+        alert("Login Google gagal: " + error.message);
+      });
+  }
+
+  // AUTH STATE
+  auth.onAuthStateChanged(user => {
+    const userInfo = document.getElementById("user-info");
+    const loginBtn = document.getElementById("btn-login");
+    const profileName = document.getElementById("profile-name");
+    const profileEmail = document.getElementById("profile-email");
+
+    if (user) {
+      const username = user.displayName || user.email.split("@")[0];
+
+      userInfo.innerHTML = `
+      <a href="#" onclick="showMode('profile')" style="text-decoration:none;">
+        👤 ${username}
+      </a>
+      <a href="#" onclick="logout()" style="margin-left:10px;">Logout</a>
+    `;
+
+      loginBtn.style.display = "none";
+
+      if (profileName && profileEmail) {
+        profileName.textContent = username;
+        profileEmail.textContent = user.email;
+      }
+
+    } else {
+      userInfo.innerHTML = "";
+      loginBtn.style.display = "inline-block";
+    }
+  });
+
+  // LOGOUT
+  function logout() {
+    auth.signOut().then(() => {
+      alert("Logout berhasil");
+      showMode('home');
+    });
+  }
+
+  // 🔥 UNLOCK SYSTEM
+  let unlockLink = "";
+  let countdown; // 🔥 biar timer tidak numpuk
+
+  function openUnlock(link) {
+    const user = auth.currentUser;
+
+    if (!user) {
+      alert("Harus login dulu 🔒");
+      showMode('login');
+      return;
+    }
+
+    unlockLink = link;
+    showMode('unlock');
+
+    let time = 60;
+    const timerText = document.getElementById("unlock-timer");
+    const btn = document.getElementById("unlock-btn");
+    const checkbox = document.getElementById("confirm-support");
+
+    btn.style.display = "none";
+    checkbox.checked = false;
+
+    // 🔥 reset timer kalau dipencet lagi
+    clearInterval(countdown);
+
+    const progressBar = document.getElementById("progress-bar");
+
+    countdown = setInterval(() => {
+      time--;
+
+      const percent = ((60 - time) / 60) * 100;
+      progressBar.style.width = percent + "%";
+
+      timerText.innerText = "Mengaktifkan akses... " + time + " detik";
+
+      if (time <= 0) {
+        clearInterval(countdown);
+
+        progressBar.style.width = "100%";
+        timerText.innerText = "Akses siap dibuka ✔";
+
+        btn.style.display = "inline-block";
+      }
+    }, 1000);
+
+btn.onclick = () => {
+  const fileInput = document.getElementById("proof-upload");
+
+      if (!checkbox.checked) {
+        alert("Tolong konfirmasi dukungan kamu 🙌");
+        return;
+      }
+
+      //Cek bukti dukungan (opsional tapi disarankan)
+      if (fileInput.files.length === 0) {
+        const proceed = confirm("Kamu belum mengupload bukti dukungan. Apakah kamu yakin ingin melanjutkan?");
+        if (!proceed) return;
+        }
+
+  btn.disabled = true;
+  btn.innerText = "Membuka...";
+
+  window.open(unlockLink, "_blank");
+
+  setTimeout(() => {
+    btn.disabled = false;
+    btn.innerText = "Continue Download";
+  }, 3000);
+  };
+  }
+
+  // (opsional kalau masih mau dipakai di tempat lain)
+  function downloadFile(link) {
+    const user = auth.currentUser;
+
+    if (!user) {
+      alert("Harus login dulu 🔒");
+      showMode('login');
+      return;
+    }
+
+    window.open(link, "_blank");
+  }
+
+  // HANDLE UPLOAD BUKTI
+    document.addEventListener("change", function (e) {
+      if (e.target.id === "proof-upload") {
+        const file = e.target.files[0];
+
+        if (file) {
+          document.getElementById("upload-status").style.display = "block";
+        }
+      }
+    });
+</script>
+
+</body>
+</html>
